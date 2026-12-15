@@ -1,6 +1,7 @@
 // A dependency-free PDF builder. Evidence images must be JPEG files.
 const fs = require('node:fs');
 const path = require('node:path');
+const { execFileSync } = require('node:child_process');
 const root = path.resolve(__dirname, '..');
 const objects = [null];
 function add(value) { objects.push(Buffer.isBuffer(value) ? value : Buffer.from(value, 'binary')); return objects.length - 1; }
@@ -59,13 +60,20 @@ function jpegSize(b) {
 }
 function evidence(file,x,y,w,h,label) {
   const f=path.join(root,'evidence',file);
+  const png=f.replace(/\.jpg$/i,'.png');
   rect(x,y,w,h,'0.94 0.96 0.98');
-  if(!fs.existsSync(f)) {
+  if(!fs.existsSync(f) && !fs.existsSync(png)) {
     txt('Evidence pending',x+16,y+h/2+7,13,'F2','0.12 0.27 0.46');
     txt(label,x+16,y+h/2-12,10);
     return;
   }
-  const b=fs.readFileSync(f), [iw,ih]=jpegSize(b);
+  // Windows screen captures commonly use PNG. Convert them in memory for PDF embedding.
+  const b=fs.existsSync(f) ? fs.readFileSync(f) : Buffer.from(execFileSync(
+    'powershell.exe', ['-NoProfile','-NonInteractive','-Command',
+      'Add-Type -AssemblyName System.Drawing; $image=[System.Drawing.Image]::FromFile($env:CW_EVIDENCE_PNG); $stream=New-Object System.IO.MemoryStream; try { $image.Save($stream,[System.Drawing.Imaging.ImageFormat]::Jpeg); [Convert]::ToBase64String($stream.ToArray()) } finally { $stream.Dispose(); $image.Dispose() }'
+    ], {encoding:'utf8',env:{...process.env,CW_EVIDENCE_PNG:png},maxBuffer:30000000}
+  ).trim(),'base64');
+  const [iw,ih]=jpegSize(b);
   const id=add(Buffer.concat([Buffer.from(`<< /Type /XObject /Subtype /Image /Width ${iw} /Height ${ih} /ColorSpace /DeviceRGB /BitsPerComponent 8 /Filter /DCTDecode /Length ${b.length} >>\nstream\n`),b,Buffer.from('\nendstream')]));
   const name='Im'+images.length; images.push({name,id});
   const scale=Math.min(w/iw,h/ih), dw=iw*scale, dh=ih*scale;

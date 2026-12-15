@@ -11,7 +11,7 @@ Coursework for MAD 4360 / 6360. GitHub username: **Moksha2609**.
 
 ## Complete the evidence
 
-The submission is ready for the genuine course certificate and tutorial screenshots. Save JPEG images in the `evidence` directory using the names below, then run `node scripts/build-pdf.js`.
+The written sections are complete. The PDF is a draft until the genuine course certificate and tutorial screenshots are added. Save PNG or JPEG images in the `evidence` directory using the names below, then run `node scripts/build-pdf.js` on Windows. PNG files are converted in memory using Windows PowerShell and System.Drawing.
 
 | File | Required evidence |
 | --- | --- |
@@ -21,6 +21,10 @@ The submission is ready for the genuine course certificate and tutorial screensh
 | `visualizing-git.jpg` | Entire Visualizing Git page with the command sequence, final graph, and system clock visible |
 
 Use the learner's actual certificate and screenshots. The PDF builder displays a pending notice for each missing image. Review the final PDF and submit it through iCollege when ready. The assignment lists the deadline as September 2, 2026, at 11:59 PM.
+
+The Main Introduction Sequence and Remote Push & Pull exercises were completed in the current browser session. The Visualizing Git command sequence was also run in its sandbox. The assignment requires screenshots of the browser and the system clock, so these still need to be captured on the learner's computer. The completed level overview and final sandbox graph were left open for that purpose. The LinkedIn course requires the learner's sign-in and completion to obtain the certificate.
+
+The `evidence/` folder is ignored by Git to keep personal screenshots and certificates local. A rebuilt PDF will contain those images. Review it before committing or sharing it.
 
 ## Resources
 

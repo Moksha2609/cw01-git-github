@@ -2,7 +2,7 @@
 
 ## 1. What is a .gitignore file, and why is it important?
 
-The `git status` command shows the state of the working tree and can help confirm that a `.gitignore` rule is excluding untracked files. A `.gitignore` file lists patterns for files and directories Git should normally leave untracked. This keeps generated files, local settings, and potentially sensitive material out of ordinary commits. Examples include `node_modules/`, `*.log`, and `.env`. Already tracked files remain tracked until removed from the index.
+The `git status --ignored` command can show files excluded by a `.gitignore` file, which lists patterns for files and directories Git should normally leave untracked. This keeps generated files, local settings, and potentially sensitive material out of ordinary commits. Examples include `node_modules/`, `*.log`, and `.env`. Already tracked files remain tracked until removed from the index.
 
 ## 2. How do you compare two commits?
 

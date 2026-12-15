@@ -92,40 +92,39 @@ endobj
 << /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> /XObject <<  >> >> /Contents 9 0 R >>
 endobj
 11 0 obj
-<< /Length 4134 >>
+<< /Length 4009 >>
 stream
 0.12 0.27 0.46 rg 0 824 595 18 re f
 BT /F2 10 Tf 0.12 0.27 0.46 rg 1 0 0 1 48 797 Tm (MAD 4360 / 6360  |  GIT AND GITHUB) Tj ET
 BT /F2 22 Tf 0.13 0.19 0.26 rg 1 0 0 1 48 759 Tm (Parts 4 and 5 - Knowledge Check) Tj ET
 BT /F2 12 Tf 0.13 0.19 0.26 rg 1 0 0 1 48 718 Tm (1. What is a .gitignore file, and why is it important?) Tj ET
-BT /F1 10.5 Tf 0.13 0.19 0.26 rg 1 0 0 1 48 698 Tm (The git status command shows the state of the working tree and can help confirm that a) Tj ET
-BT /F1 10.5 Tf 0.13 0.19 0.26 rg 1 0 0 1 48 684 Tm (.gitignore rule is excluding untracked files. A .gitignore file lists patterns for files) Tj ET
-BT /F1 10.5 Tf 0.13 0.19 0.26 rg 1 0 0 1 48 670 Tm (and directories Git should normally leave untracked. This keeps generated files, local) Tj ET
-BT /F1 10.5 Tf 0.13 0.19 0.26 rg 1 0 0 1 48 656 Tm (settings, and potentially sensitive material out of ordinary commits. Examples include) Tj ET
-BT /F1 10.5 Tf 0.13 0.19 0.26 rg 1 0 0 1 48 642 Tm (node_modules/, *.log, and .env. Already tracked files remain tracked until removed from the) Tj ET
-BT /F1 10.5 Tf 0.13 0.19 0.26 rg 1 0 0 1 48 628 Tm (index.) Tj ET
-BT /F2 12 Tf 0.13 0.19 0.26 rg 1 0 0 1 48 597 Tm (2. How do you compare two commits?) Tj ET
-BT /F1 10.5 Tf 0.13 0.19 0.26 rg 1 0 0 1 48 577 Tm (The git diff command compares the contents of two commits. Run git diff <older-hash>) Tj ET
-BT /F1 10.5 Tf 0.13 0.19 0.26 rg 1 0 0 1 48 563 Tm (<newer-hash> to see the changes from the first commit to the second. Use git log to find) Tj ET
-BT /F1 10.5 Tf 0.13 0.19 0.26 rg 1 0 0 1 48 549 Tm (the hashes and git diff --stat <older-hash> <newer-hash> for a summary of changed files.) Tj ET
-BT /F2 12 Tf 0.13 0.19 0.26 rg 1 0 0 1 48 518 Tm (3. What is HEAD?) Tj ET
-BT /F1 10.5 Tf 0.13 0.19 0.26 rg 1 0 0 1 48 498 Tm (The git checkout command can move HEAD to another branch or commit. HEAD normally points to) Tj ET
-BT /F1 10.5 Tf 0.13 0.19 0.26 rg 1 0 0 1 48 484 Tm (the current branch, which points to its latest commit. Checking out another branch changes) Tj ET
-BT /F1 10.5 Tf 0.13 0.19 0.26 rg 1 0 0 1 48 470 Tm (which branch HEAD points to. A new commit advances the current branch, and a reset can move) Tj ET
-BT /F1 10.5 Tf 0.13 0.19 0.26 rg 1 0 0 1 48 456 Tm (its tip to another commit. In detached HEAD state, HEAD points directly to a commit.) Tj ET
-BT /F2 12 Tf 0.13 0.19 0.26 rg 1 0 0 1 48 425 Tm (4. How do you discard changes to a file?) Tj ET
-BT /F1 10.5 Tf 0.13 0.19 0.26 rg 1 0 0 1 48 405 Tm (The git restore <file> command discards unstaged changes to that file by restoring its) Tj ET
-BT /F1 10.5 Tf 0.13 0.19 0.26 rg 1 0 0 1 48 391 Tm (working-tree contents from the index. Any staged version remains in the index. The) Tj ET
-BT /F1 10.5 Tf 0.13 0.19 0.26 rg 1 0 0 1 48 377 Tm (discarded unstaged edits may be difficult to recover, so check git diff first. To unstage a) Tj ET
-BT /F1 10.5 Tf 0.13 0.19 0.26 rg 1 0 0 1 48 363 Tm (file while retaining its working-tree edits, use git restore --staged <file>.) Tj ET
-BT /F2 12 Tf 0.13 0.19 0.26 rg 1 0 0 1 48 332 Tm (5. How does reverting a commit differ from resetting?) Tj ET
-BT /F1 10.5 Tf 0.13 0.19 0.26 rg 1 0 0 1 48 312 Tm (The git revert <commit-hash> command creates a new commit that reverses the changes) Tj ET
-BT /F1 10.5 Tf 0.13 0.19 0.26 rg 1 0 0 1 48 298 Tm (introduced by the specified commit. The original commit remains in history, which makes) Tj ET
-BT /F1 10.5 Tf 0.13 0.19 0.26 rg 1 0 0 1 48 284 Tm (reverting useful for shared branches. git reset <commit> moves the current branch pointer) Tj ET
-BT /F1 10.5 Tf 0.13 0.19 0.26 rg 1 0 0 1 48 270 Tm (and can also change the index and working tree depending on the mode. Resetting shared) Tj ET
-BT /F1 10.5 Tf 0.13 0.19 0.26 rg 1 0 0 1 48 256 Tm (history can disrupt collaborators.) Tj ET
-BT /F2 12 Tf 0.13 0.19 0.26 rg 1 0 0 1 48 225 Tm (Part 5 - GitHub account) Tj ET
-BT /F1 11 Tf 0.13 0.19 0.26 rg 1 0 0 1 48 205 Tm (GitHub username: Moksha2609) Tj ET
+BT /F1 10.5 Tf 0.13 0.19 0.26 rg 1 0 0 1 48 698 Tm (The git status --ignored command can show files excluded by a .gitignore file, which lists) Tj ET
+BT /F1 10.5 Tf 0.13 0.19 0.26 rg 1 0 0 1 48 684 Tm (patterns for files and directories Git should normally leave untracked. This keeps) Tj ET
+BT /F1 10.5 Tf 0.13 0.19 0.26 rg 1 0 0 1 48 670 Tm (generated files, local settings, and potentially sensitive material out of ordinary) Tj ET
+BT /F1 10.5 Tf 0.13 0.19 0.26 rg 1 0 0 1 48 656 Tm (commits. Examples include node_modules/, *.log, and .env. Already tracked files remain) Tj ET
+BT /F1 10.5 Tf 0.13 0.19 0.26 rg 1 0 0 1 48 642 Tm (tracked until removed from the index.) Tj ET
+BT /F2 12 Tf 0.13 0.19 0.26 rg 1 0 0 1 48 611 Tm (2. How do you compare two commits?) Tj ET
+BT /F1 10.5 Tf 0.13 0.19 0.26 rg 1 0 0 1 48 591 Tm (The git diff command compares the contents of two commits. Run git diff <older-hash>) Tj ET
+BT /F1 10.5 Tf 0.13 0.19 0.26 rg 1 0 0 1 48 577 Tm (<newer-hash> to see the changes from the first commit to the second. Use git log to find) Tj ET
+BT /F1 10.5 Tf 0.13 0.19 0.26 rg 1 0 0 1 48 563 Tm (the hashes and git diff --stat <older-hash> <newer-hash> for a summary of changed files.) Tj ET
+BT /F2 12 Tf 0.13 0.19 0.26 rg 1 0 0 1 48 532 Tm (3. What is HEAD?) Tj ET
+BT /F1 10.5 Tf 0.13 0.19 0.26 rg 1 0 0 1 48 512 Tm (The git checkout command can move HEAD to another branch or commit. HEAD normally points to) Tj ET
+BT /F1 10.5 Tf 0.13 0.19 0.26 rg 1 0 0 1 48 498 Tm (the current branch, which points to its latest commit. Checking out another branch changes) Tj ET
+BT /F1 10.5 Tf 0.13 0.19 0.26 rg 1 0 0 1 48 484 Tm (which branch HEAD points to. A new commit advances the current branch, and a reset can move) Tj ET
+BT /F1 10.5 Tf 0.13 0.19 0.26 rg 1 0 0 1 48 470 Tm (its tip to another commit. In detached HEAD state, HEAD points directly to a commit.) Tj ET
+BT /F2 12 Tf 0.13 0.19 0.26 rg 1 0 0 1 48 439 Tm (4. How do you discard changes to a file?) Tj ET
+BT /F1 10.5 Tf 0.13 0.19 0.26 rg 1 0 0 1 48 419 Tm (The git restore <file> command discards unstaged changes to that file by restoring its) Tj ET
+BT /F1 10.5 Tf 0.13 0.19 0.26 rg 1 0 0 1 48 405 Tm (working-tree contents from the index. Any staged version remains in the index. The) Tj ET
+BT /F1 10.5 Tf 0.13 0.19 0.26 rg 1 0 0 1 48 391 Tm (discarded unstaged edits may be difficult to recover, so check git diff first. To unstage a) Tj ET
+BT /F1 10.5 Tf 0.13 0.19 0.26 rg 1 0 0 1 48 377 Tm (file while retaining its working-tree edits, use git restore --staged <file>.) Tj ET
+BT /F2 12 Tf 0.13 0.19 0.26 rg 1 0 0 1 48 346 Tm (5. How does reverting a commit differ from resetting?) Tj ET
+BT /F1 10.5 Tf 0.13 0.19 0.26 rg 1 0 0 1 48 326 Tm (The git revert <commit-hash> command creates a new commit that reverses the changes) Tj ET
+BT /F1 10.5 Tf 0.13 0.19 0.26 rg 1 0 0 1 48 312 Tm (introduced by the specified commit. The original commit remains in history, which makes) Tj ET
+BT /F1 10.5 Tf 0.13 0.19 0.26 rg 1 0 0 1 48 298 Tm (reverting useful for shared branches. git reset <commit> moves the current branch pointer) Tj ET
+BT /F1 10.5 Tf 0.13 0.19 0.26 rg 1 0 0 1 48 284 Tm (and can also change the index and working tree depending on the mode. Resetting shared) Tj ET
+BT /F1 10.5 Tf 0.13 0.19 0.26 rg 1 0 0 1 48 270 Tm (history can disrupt collaborators.) Tj ET
+BT /F2 12 Tf 0.13 0.19 0.26 rg 1 0 0 1 48 239 Tm (Part 5 - GitHub account) Tj ET
+BT /F1 11 Tf 0.13 0.19 0.26 rg 1 0 0 1 48 219 Tm (GitHub username: Moksha2609) Tj ET
 0.78 0.82 0.87 rg 48 48 499 1 re f
 BT /F1 9 Tf 0.13 0.19 0.26 rg 1 0 0 1 48 31 Tm (CW 01 - Git and GitHub) Tj ET
 BT /F1 9 Tf 0.13 0.19 0.26 rg 1 0 0 1 535 31 Tm (4) Tj ET
@@ -148,9 +147,9 @@ xref
 0000002723 00000 n 
 0000004891 00000 n 
 0000005044 00000 n 
-0000009231 00000 n 
+0000009106 00000 n 
 trailer
 << /Size 13 /Root 1 0 R >>
 startxref
-9385
+9260
 %%EOF
